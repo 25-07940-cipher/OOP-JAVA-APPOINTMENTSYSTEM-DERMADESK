@@ -36,31 +36,39 @@ public class DermaDeskApp extends JFrame {
     private JPanel createWelcomePanel() {
         JPanel panel = new JPanel(new GridBagLayout());
         panel.setBackground(new Color(242, 247, 247));
+
         JPanel content = new JPanel();
         content.setBackground(Color.WHITE);
         content.setBorder(BorderFactory.createEmptyBorder(35, 55, 35, 55));
         content.setLayout(new BoxLayout(content, BoxLayout.Y_AXIS));
+        content.setPreferredSize(new Dimension(410, 313));
+
         JLabel title = new JLabel("DermaDesk");
         title.setFont(new Font("SansSerif", Font.BOLD, 38));
         title.setForeground(NAVY);
         title.setAlignmentX(Component.CENTER_ALIGNMENT);
+
         JLabel subtitle = new JLabel("Dermatology Clinic Appointment System");
         subtitle.setFont(new Font("SansSerif", Font.PLAIN, 15));
         subtitle.setForeground(Color.DARK_GRAY);
         subtitle.setAlignmentX(Component.CENTER_ALIGNMENT);
+
         JButton customerButton = makeButton("Continue as Customer");
         JButton staffButton = makeButton("Continue as Clinic Staff");
         customerButton.setAlignmentX(Component.CENTER_ALIGNMENT);
         staffButton.setAlignmentX(Component.CENTER_ALIGNMENT);
+
         customerButton.addActionListener(e -> {
             refreshServiceChoices();
             cardLayout.show(mainPanel, "customer");
         });
+
         staffButton.addActionListener(e -> {
             refreshStaffTable();
             refreshServiceTable();
             cardLayout.show(mainPanel, "staff");
         });
+
         content.add(title);
         content.add(Box.createVerticalStrut(8));
         content.add(subtitle);
@@ -69,12 +77,61 @@ public class DermaDeskApp extends JFrame {
         content.add(Box.createVerticalStrut(12));
         content.add(staffButton);
         content.add(Box.createVerticalStrut(15));
+
         JLabel note = new JLabel("Demo version | Sample services and appointments");
         note.setFont(new Font("SansSerif", Font.ITALIC, 11));
         note.setForeground(Color.GRAY);
         note.setAlignmentX(Component.CENTER_ALIGNMENT);
         content.add(note);
-        panel.add(content);
+
+        ImagePanel topImage = new ImagePanel("images/top.jpg");
+        ImagePanel leftImage = new ImagePanel("images/left.jpg");
+        ImagePanel rightImage = new ImagePanel("images/right.jpg");
+        ImagePanel bottomImage = new ImagePanel("images/bottom.jpg");
+
+        topImage.setPreferredSize(new Dimension(520, 130));
+        leftImage.setPreferredSize(new Dimension(160, 330));
+        rightImage.setPreferredSize(new Dimension(150, 350));
+        bottomImage.setPreferredSize(new Dimension(500, 110));
+
+        GridBagConstraints g = new GridBagConstraints();
+        g.insets = new Insets(8, 8, 8, 8);
+        g.fill = GridBagConstraints.BOTH;
+
+        g.gridx = 0;
+        g.gridy = 0;
+        g.gridwidth = 3;
+        g.gridheight = 1;
+        g.weightx = 1;
+        g.weighty = 0.35;
+        panel.add(topImage, g);
+
+        g.gridx = 0;
+        g.gridy = 1;
+        g.gridwidth = 1;
+        g.weightx = 0.3;
+        g.weighty = 1;
+        panel.add(leftImage, g);
+
+        g.gridx = 1;
+        g.gridy = 1;
+        g.weightx = 0.8;
+        g.weighty = 1;
+        panel.add(content, g);
+
+        g.gridx = 2;
+        g.gridy = 1;
+        g.weightx = 0.3;
+        g.weighty = 1;
+        panel.add(rightImage, g);
+
+        g.gridx = 0;
+        g.gridy = 2;
+        g.gridwidth = 3;
+        g.weightx = 1;
+        g.weighty = 0.3;
+        panel.add(bottomImage, g);
+
         return panel;
     }
 
@@ -371,6 +428,39 @@ public class DermaDeskApp extends JFrame {
 
     private void showError(String message) {
         JOptionPane.showMessageDialog(this, message, "DermaDesk", JOptionPane.WARNING_MESSAGE);
+    }
+
+    private class ImagePanel extends JPanel {
+
+        private Image image;
+
+        public ImagePanel(String imagePath) {
+            image = new ImageIcon(imagePath).getImage();
+            setOpaque(false);
+        }
+
+        @Override
+        protected void paintComponent(Graphics g) {
+            super.paintComponent(g);
+
+            if (image != null && image.getWidth(this) > 0 && image.getHeight(this) > 0) {
+                int panelWidth = getWidth();
+                int panelHeight = getHeight();
+
+                double scale = Math.max(
+                    (double) panelWidth / image.getWidth(this),
+                    (double) panelHeight / image.getHeight(this)
+                );
+
+                int imageWidth = (int) (image.getWidth(this) * scale);
+                int imageHeight = (int) (image.getHeight(this) * scale);
+
+                int x = (panelWidth - imageWidth) / 2;
+                int y = (panelHeight - imageHeight) / 2;
+
+                g.drawImage(image, x, y, imageWidth, imageHeight, this);
+            }
+        }
     }
 
     public static void main(String[] args) {
