@@ -62,9 +62,9 @@ The following table shows the assigned tasks and responsibilities of each team m
 
 | Team Member | Assigned Tasks |
 |---|---|
-| **Borabo, Aljay Emmanuel O.** | Research and gathering of information. |
-| **Marquez, Aaron Ezekiel C.** | Proposal preparation and organization of content. |
-| **Pajarillo, John Micheal C.** | Proofreading and final review of the proposal. |
+| **Borabo, Aljay Emmanuel O.** | - |
+| **Marquez, Aaron Ezekiel C.** | Leader - Programmer/organization of content/System Outline |
+| **Pajarillo, John Micheal C.** | Programmer/Proofreader/Documentation |
 
 
 ## Applicant Module
