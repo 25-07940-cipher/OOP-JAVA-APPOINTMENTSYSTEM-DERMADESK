@@ -74,7 +74,8 @@ This section presents the main interfaces and features of the DermaDesk Dermatol
 ### 1. Customer Portal – Appointment Request
 
 <p align="center">
-  <img src="images/AppointmentRequesting.webp" alt="Customer Portal" width="100%">
+  <img width="1230" height="800" alt="AppointmentRequesting" src="https://github.com/user-attachments/assets/09c99e5b-a949-4d46-907d-cc054f474310" />
+
 </p>
 
 <p align="center">
@@ -91,7 +92,8 @@ This section presents the features of the DermaDesk Dermatology Clinic Staff Sec
 ### Clinic Staff Login
 
 <p align="center">
-  <img src="images/StaffLogIn.webp" alt="Clinic Staff Login" width="100%">
+  <img width="1226" height="797" alt="StaffLogIn" src="https://github.com/user-attachments/assets/fed865ca-d0f4-4d74-8111-95d09c900faf" />
+
 </p>
 
 <br>
@@ -107,7 +109,8 @@ This section presents the features of the DermaDesk Dermatology Clinic Staff Sec
 ### Clinic Staff Dashboard – Confirmed Appointments
 
 <p align="center">
-  <img src="images/Status_Confirmed.png" alt="Confirmed Appointments" width="100%">
+  <img width="1227" height="793" alt="Status_Confirmed" src="https://github.com/user-attachments/assets/8aa2225e-4d44-46c3-83be-7881a684235f" />
+
 </p>
 
 <p align="center">
@@ -121,7 +124,8 @@ This section presents the features of the DermaDesk Dermatology Clinic Staff Sec
 ### Clinic Staff Dashboard – Pending Appointments
 
 <p align="center">
-  <img src="images/Status_Pending.png" alt="Pending Appointments" width="100%">
+ <img width="1232" height="800" alt="Status_Pending" src="https://github.com/user-attachments/assets/b839b61b-c3f9-4807-a327-6a27a0b5e9ba" />
+
 </p>
 
 <br>
