@@ -8,6 +8,23 @@ DermaDesk is a Java-based desktop application designed to simplify appointment s
 
 The system also provides clinic staff with tools to manage service information and appointment requests. Staff can review bookings and confirm, reschedule, reject, or cancel appointments. A scheduling conflict checker helps prevent overlapping appointments by considering existing pending, confirmed, and rescheduled bookings.
 
+## General Objectives
+The general objective of this project is to develop a simple Java-based dermatology clinic appointment system that allows customers to browse services and prices, book available schedules, and view booking status, while enabling clinic staff to manage appointments and prevent scheduling conflicts.
+
+## Specific Onjectives
+The specific objectives of this project are: 
+1. To provide separate customer and staff interfaces with access to functions based on the 
+selected account role. 
+2. To display the clinic's available dermatology services, descriptions, prices, and estimated 
+service durations. 
+3. To allow customers to select a service and choose a preferred appointment date and time. 
+4. To check the appointment schedule and prevent bookings that overlap with an existing 
+active appointment. 
+5. To allow clinic staff to confirm, reschedule, reject, or cancel customer appointments. 
+6. To allow customers to view their appointment details and the latest booking status. 
+7. To allow authorized staff to add, update, or mark clinic services as unavailable and 
+maintain the displayed price list. 
+
 ## Key Features
 
 - **Service Catalog** – Displays available dermatology services, including their descriptions, prices, and estimated durations.
@@ -21,6 +38,101 @@ The system also provides clinic staff with tools to manage service information a
 
 - **Customers** – Individuals who want to browse dermatology services and schedule clinic appointments.
 - **Clinic Owner and Staff** – Personnel responsible for maintaining service information and handling appointment requests.
+
+
+## JAVA AND OOP CONCEPTS
+
+This section explains how the project will apply the concepts learned in OOP 101.
+
+| OOP Concept | How It Will Be Used |
+|---|---|
+| **Classes and Objects** | Use classes such as `UserAccount`, `Service`, `Appointment`, `BookingManager`, `ServiceCatalog`, and `DermaDeskApp` to represent users, clinic services, bookings, and the system's main functions. |
+| **Methods** | Use methods to display services, calculate appointment end times, check schedule availability, create bookings, update appointment status, reschedule appointments, and manage service prices. |
+| **Encapsulation** | Keep user details, service information, and appointment data in private attributes. Use public getters, setters, and methods to access or update the data. |
+| **Inheritance** | Inheritance is not required for the basic version If the team has enough time, `CustomerAccount` and `StaffAccount` may extend a common `UserAccount` class. |
+| **Polymorphism** | Polymorphism may be demonstrated if `CustomerAccount` and `StaffAccount` are implemented as subclasses with their own `displayMenu()` methods. It can be omitted if the basic design does not need it. |
+| **Abstraction** | Provide methods such as `checkAvailability()` and `rescheduleAppointment()` so the user interface does not need to handle the internal scheduling checks. |
+| **Exception Handling** | Handle empty customer details, invalid date or time formats, invalid prices, and attempts to book or reschedule an unavailable time to prevent errors and keep the system running properly. |
+| **Arrays / Collections** | Use `ArrayList` or other suitable Java collections to store user accounts, available services, and appointment records. |
+
+
+## TEAM RESPONSIBILITIES
+
+The following table shows the assigned tasks and responsibilities of each team member in preparing the project proposal.
+
+| Team Member | Assigned Tasks |
+|---|---|
+| **Borabo, Aljay Emmanuel O.** | Research and gathering of information. |
+| **Marquez, Aaron Ezekiel C.** | Proposal preparation and organization of content. |
+| **Pajarillo, John Micheal C.** | Proofreading and final review of the proposal. |
+
+
+## Applicant Module
+
+This section presents the main interfaces and features of the DermaDesk Dermatology Clinic Appointment System.
+
+### 1. Customer Portal – Appointment Request
+
+<p align="center">
+  <img src="images/AppointmentRequesting.webp" alt="Customer Portal" width="100%">
+</p>
+
+<p align="center">
+  <i>
+    The Customer Portal allows customers to request an appointment by entering their name, selecting a dermatology service, and choosing their preferred date and time. It also displays appointment history, including the service, schedule, duration, and booking status. Customers can refresh their bookings or return to the home page.
+  </i>
+</p>
+
+---
+## Staff Module
+
+This section presents the features of the DermaDesk Dermatology Clinic Staff Section System.
+
+### Clinic Staff Login
+
+<p align="center">
+  <img src="images/StaffLogIn.webp" alt="Clinic Staff Login" width="100%">
+</p>
+
+<br>
+
+<p align="center">
+  <i>
+    The Clinic Staff Login requires password verification before staff can access appointment management features. It helps restrict access to staff functions and prevents unauthorized users from managing clinic appointments.
+  </i>
+</p>
+
+<br>
+
+### Clinic Staff Dashboard – Confirmed Appointments
+
+<p align="center">
+  <img src="images/Status_Confirmed.png" alt="Confirmed Appointments" width="100%">
+</p>
+
+<p align="center">
+  <i>
+    The Clinic Staff Dashboard allows staff to manage customer appointment requests. It displays customer information, selected services, appointment dates, times, durations, and booking statuses. Staff can confirm, reschedule, reject, cancel, or refresh appointments. They can also manage clinic services through the Service Catalog.
+  </i>
+</p>
+
+---
+
+### Clinic Staff Dashboard – Pending Appointments
+
+<p align="center">
+  <img src="images/Status_Pending.png" alt="Pending Appointments" width="100%">
+</p>
+
+<br>
+
+<p align="center">
+  <i>
+    This interface displays appointment requests with a Pending status. These appointments are waiting for staff action. Staff can select an appointment and confirm, reschedule, reject, or cancel the booking. This feature helps organize and manage customer appointment requests.
+  </i>
+</p>
+
+<br>
 
 ## Technologies and Concepts
 

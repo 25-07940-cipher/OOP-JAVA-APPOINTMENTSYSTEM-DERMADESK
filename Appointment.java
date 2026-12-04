@@ -9,8 +9,7 @@ public class Appointment {
     private LocalTime startTime;
     private String status;
 
-    public Appointment(int appointmentId, String customer, Service service,
-                       LocalDate appointmentDate, LocalTime startTime, String status) {
+    public Appointment(int appointmentId, String customer, Service service, LocalDate appointmentDate, LocalTime startTime, String status) {
         this.appointmentId = appointmentId;
         this.customer = customer;
         this.service = service;
@@ -19,8 +18,7 @@ public class Appointment {
         this.status = status;
     }
 
-    public static Appointment createAppointment(int appointmentId, String customer, Service service,
-                                                LocalDate appointmentDate, LocalTime startTime, String status) {
+    public static Appointment createAppointment(int appointmentId, String customer, Service service,LocalDate appointmentDate, LocalTime startTime, String status) {
         return new Appointment(appointmentId, customer, service, appointmentDate, startTime, status);
     }
 
