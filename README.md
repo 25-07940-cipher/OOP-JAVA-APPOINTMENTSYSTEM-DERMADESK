@@ -71,6 +71,11 @@ The following table shows the assigned tasks and responsibilities of each team m
 
 This section presents the main interfaces and features of the DermaDesk Dermatology Clinic Appointment System.
 
+<p align="center">
+  <img width="1230" height="800" alt="HP" src="https://github.com/user-attachments/assets/09c99e5b-a949-4d46-907d-cc054f474310" />
+
+</p>
+
 ### 1. Customer Portal – Appointment Request
 
 <p align="center">
